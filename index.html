@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tall Mommy's Tie-Up Game</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background: linear-gradient(#1a0033, #330066); 
+            color: #ff99cc; 
+            text-align: center; 
+            padding: 40px; 
+            margin: 0;
+        }
+        h1 { color: #ff66aa; font-size: 2.5em; }
+        button { 
+            background: #9900cc; 
+            color: white; 
+            padding: 18px 40px; 
+            font-size: 22px; 
+            border: none; 
+            border-radius: 12px; 
+            cursor: pointer; 
+            margin: 20px;
+        }
+        button:hover { background: #ff00aa; transform: scale(1.05); }
+        #scene { 
+            margin: 40px auto; 
+            max-width: 700px; 
+            font-size: 1.3em; 
+            line-height: 1.6; 
+            background: rgba(0,0,0,0.4); 
+            padding: 30px; 
+            border-radius: 15px;
+        }
+        .mommy { font-size: 28px; color: #ff3399; text-shadow: 0 0 10px #ff00aa; }
+    </style>
+</head>
+<body>
+    <h1>🌸 Tall Dominant Mommy's Random Tie-Up Game 🌸</h1>
+    <p>You're so small beneath me, puppy... Ready to be tied up and held however I want?</p>
+    <button onclick="summonMommy()">Summon Tall Mommy</button>
+    <div id="scene"></div>
+
+    <script>
+        const ties = [
+            "wrists bound tightly behind your back with soft pink silk rope",
+            "spread-eagle on the bed with my favorite velvet cuffs on wrists and ankles",
+            "hogtied firmly, ankles pulled to wrists, completely arched for me",
+            "suspended in a full-body rope harness, gently swinging",
+            "strict box-tie on your arms with your legs frogtied",
+            "forced into a cute little ball tie with wrist-to-ankle straps",
+            "blindfolded and chained spread out to all four corners",
+            "arms pinned in a reverse prayer position, thighs tied together"
+        ];
+
+        const holds = [
+            "cradling you in my lap like my personal toy, one hand around your throat",
+            "pinning you underneath me with my full weight, whispering how helpless you are",
+            "carrying you over my shoulder like a prize",
+            "spooning you tightly from behind, my long legs wrapped possessively around yours",
+            "holding you in a full nelson while you feel tiny against my chest",
+            "sitting on your bound body, looking down at my good tied-up boy",
+            "rocking you gently in my arms while you squirm in the ropes"
+        ];
+
+        function summonMommy() {
+            const randomTie = ties[Math.floor(Math.random() * ties.length)];
+            const randomHold = holds[Math.floor(Math.random() * holds.length)];
+            const scene = document.getElementById('scene');
+            
+            scene.innerHTML = `
+                <div class="mommy">💕 A tall, dominant Mommy towers over you... 💕</div>
+                <p>I grab you and tie you up nice and tight... <strong>${randomTie}</strong>.</p>
+                <p>Then I pull my helpless little puppy close and hold you... <strong>${randomHold}</strong>.</p>
+                <p>How does it feel being completely mine?</p>
+                <button onclick="summonMommy()">New Random Scene - Play Again</button>
+            `;
+        }
+    </script>
+</body>
+</html>
